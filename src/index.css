@@ -1,0 +1,23 @@
+
+
+@import "tailwindcss";
+*{
+  
+  box-sizing: border-box;
+  /* font-family: 'General SanS'; */
+}
+html,body{
+  height: 100%;
+  width: 100%;
+}
+
+
+:root {
+  --green-primary: #2F7D4E;
+  --green-muted: #5FA37A;
+  --green-light: #EAF4EE;
+  --bg-main: #EEF6F1;
+  --text-primary: #1F2D27;
+  --text-secondary: #4B5D54;
+  --border-soft: #D8E6DD;
+}
